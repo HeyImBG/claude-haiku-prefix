@@ -1,0 +1,6 @@
+{
+  "name": "claude-haiku-prefix",
+  "description": "A Claude Code mod that runs one turn on Haiku when the message starts with h:.",
+  "owner": { "name": "HeyImBG" },
+  "plugins": [{ "name": "haiku-prefix", "source": "./" }]
+}

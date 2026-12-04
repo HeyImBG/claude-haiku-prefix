@@ -1,0 +1,8 @@
+{
+  "name": "haiku-prefix",
+  "version": "0.1.0",
+  "description": "Start a message with h: to run that one turn on Haiku; the next turn goes back to the session model.",
+  "author": { "name": "HeyImBG" },
+  "license": "MIT",
+  "repository": "https://github.com/HeyImBG/claude-haiku-prefix"
+}
